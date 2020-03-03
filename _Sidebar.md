@@ -1,3 +1,3 @@
-- [首页](/Home.md)
+- [首页](https://github.com/spec-rfc-cn/template/wiki)
 - 贡献流程
-  - [issue标签说明](/issue-label.md)
+  - [issue标签说明](https://github.com/spec-rfc-cn/template/wiki/issue-label)
