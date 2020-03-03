@@ -68,3 +68,4 @@ ai之父/c++之父都是别国人,难道我国就没有nb的人了吗,
 - 新仓库创建流程
 - reivew流程
 - 用wiki来展示spec/rfc周边的话题
+- [认识issue标签](/issue-label.md)
