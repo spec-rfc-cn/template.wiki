@@ -1,3 +1,4 @@
 - [首页](https://github.com/spec-rfc-cn/template/wiki)
 - 贡献流程
   - [issue标签说明](https://github.com/spec-rfc-cn/template/wiki/issue-label)
+  - [组织结构](https://github.com/spec-rfc-cn/template/wiki/org)
