@@ -36,6 +36,6 @@ spec-cn下会有多个子team,这些team和spec/rfc项目一一对应,
 ## 如果我想给sdp rfc做贡献,或想维护sdp的rfc
 
 请在come.with.me中提issue,具体信息包括sdp rfc的url地址,
-是否想称为维护者即可.组织维护者会建立新的仓库,
+是否想成为维护者即可.组织维护者会建立新的仓库,
 也就是sdp.rfc.cn,邀请加入组织并加入到指定team(如果您向成为维护者).
 这就是整个前期准备工作.

@@ -2,3 +2,4 @@
 - 贡献流程
   - [issue标签说明](https://github.com/spec-rfc-cn/template/wiki/issue-label)
   - [组织结构](https://github.com/spec-rfc-cn/template/wiki/org)
+  - [新spec/rfc分析之前的准备](https://github.com/spec-rfc-cn/template/wiki/new-project)
