@@ -4,3 +4,4 @@
   - [组织结构](https://github.com/spec-rfc-cn/template/wiki/org)
   - [新spec/rfc分析之前的准备](https://github.com/spec-rfc-cn/template/wiki/new-project)
   - [成为维护者](https://github.com/spec-rfc-cn/template/wiki/join-us)
+  - [提交格式](https://github.com/spec-rfc-cn/template/wiki/commit)

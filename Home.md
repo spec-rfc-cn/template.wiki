@@ -61,7 +61,7 @@ ai之父/c++之父都是别国人,难道我国就没有nb的人了吗,
 - [整个组织的结构和工作的推进方式](https://github.com/spec-rfc-cn/template/wiki/org)
 - [为新spec或rfc贡献的流程说明](https://github.com/spec-rfc-cn/template/wiki/new-project)
 - [有精力有时间请加入我们,一起做好维护工作](https://github.com/spec-rfc-cn/template/wiki/join-us)
-- 提交格式
+- [提交格式](https://github.com/spec-rfc-cn/template/wiki/commit)
 - 维护者,请了解issue/pr流程
 - 里程碑制定流程
 - 发布计划流程
