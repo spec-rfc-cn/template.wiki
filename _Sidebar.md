@@ -6,3 +6,4 @@
   - [成为维护者](https://github.com/spec-rfc-cn/template/wiki/join-us)
   - [提交格式](https://github.com/spec-rfc-cn/template/wiki/commit)
   - [维护者处理issue/pr的流程](https://github.com/spec-rfc-cn/template/wiki/issue-pr)
+  - [发布计划流程](https://github.com/spec-rfc-cn/template/wiki/release)
