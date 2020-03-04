@@ -7,3 +7,4 @@
   - [提交格式](https://github.com/spec-rfc-cn/template/wiki/commit)
   - [维护者处理issue/pr的流程](https://github.com/spec-rfc-cn/template/wiki/issue-pr)
   - [发布计划流程](https://github.com/spec-rfc-cn/template/wiki/release)
+  - [里程碑制定流程](https://github.com/spec-rfc-cn/template/wiki/milestone)
